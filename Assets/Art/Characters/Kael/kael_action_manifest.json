@@ -1,6 +1,7 @@
 {
   "character": "Kael",
   "source": "kael_action_sheet.png",
+  "dedicatedWalkSource": "kael_walk_sheet.png",
   "dedicatedRunSource": "kael_run_sheet.png",
   "sheet": {
     "width": 1448,
@@ -37,7 +38,7 @@
   ],
   "runtimeBindings": {
     "idle": [0, 1],
-    "walk": [2, 3, 2, 3],
+    "walk": "kael_walk_sheet.png: 8-frame human gait strip, preferred over action-sheet fallback frames 2/3",
     "run": "kael_run_sheet.png: 6-frame sprint strip, preferred over action-sheet fallback frames 4/5",
     "attack": [6, 7, 8, 9],
     "hurt": [10],

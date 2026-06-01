@@ -649,10 +649,31 @@ namespace EvaniaDemo
             }
 
             idle = new[] { frames[0] };
-            walk = new[] { frames[2], frames[3], frames[2], frames[3] };
+            walk = TryLoadKaelWalkSheet() ?? new[] { frames[2], frames[3], frames[2], frames[3] };
             run = TryLoadKaelRunSheet() ?? new[] { frames[4], frames[5], frames[4], frames[5] };
             attack = new[] { frames[6], frames[7], frames[8], frames[9] };
             return true;
+        }
+
+        private static Sprite[] TryLoadKaelWalkSheet()
+        {
+            var path = Path.Combine(Application.dataPath, "Art/Characters/Kael/kael_walk_sheet.png");
+            if (!File.Exists(path))
+            {
+                return null;
+            }
+
+            var bytes = File.ReadAllBytes(path);
+            var tex = new Texture2D(2, 2, TextureFormat.RGBA32, false);
+            if (!tex.LoadImage(bytes))
+            {
+                return null;
+            }
+
+            tex.name = "Kael Dedicated Walk Sheet";
+            tex.filterMode = FilterMode.Bilinear;
+            tex.wrapMode = TextureWrapMode.Clamp;
+            return SliceHorizontalSheet(tex, 8, 1.48f, "Kael Walk Frame ");
         }
 
         private static Sprite[] TryLoadKaelRunSheet()
@@ -673,10 +694,10 @@ namespace EvaniaDemo
             tex.name = "Kael Dedicated Run Sheet";
             tex.filterMode = FilterMode.Bilinear;
             tex.wrapMode = TextureWrapMode.Clamp;
-            return SliceHorizontalSheet(tex, 6, 1.42f);
+            return SliceHorizontalSheet(tex, 6, 1.42f, "Kael Run Frame ");
         }
 
-        private static Sprite[] SliceHorizontalSheet(Texture2D tex, int frameCount, float desiredWorldHeight)
+        private static Sprite[] SliceHorizontalSheet(Texture2D tex, int frameCount, float desiredWorldHeight, string frameNamePrefix)
         {
             var cellWidth = tex.width / frameCount;
             var ppu = tex.height / desiredWorldHeight;
@@ -686,7 +707,7 @@ namespace EvaniaDemo
             {
                 var rect = new Rect(index * cellWidth, 0, cellWidth, tex.height);
                 var sprite = Sprite.Create(tex, rect, FindFrameFootPivot(tex, rect), ppu);
-                sprite.name = "Kael Run Frame " + index;
+                sprite.name = frameNamePrefix + index;
                 sprites.Add(sprite);
             }
 

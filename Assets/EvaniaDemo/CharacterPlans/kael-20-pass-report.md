@@ -13,7 +13,7 @@ Runtime entry: `Assets/Scripts/EvaniaDemo/EvaniaDemoBootstrap.cs`
 5. Scarf continuity: pass - scarf/cape direction supports movement and attack momentum.
 6. Armor continuity: pass - shoulder and arm armor remain visible across poses.
 7. Idle usability: pass - two-frame idle loop is available.
-8. Walk usability: pass - two-frame walk loop is available and doubled for prototype timing.
+8. Walk usability: pass - dedicated 8-frame human gait strip is available at `Assets/Art/Characters/Kael/kael_walk_sheet.png`; legs now alternate through contact, passing, and opposite-contact poses.
 9. Run usability: pass - dedicated 6-frame sprint strip is available at `Assets/Art/Characters/Kael/kael_run_sheet.png`; the action sheet's two-frame run is now fallback only.
 10. Attack readability: pass - four attack frames include windup, active arcs, heavy slash, and dash slash.
 11. Hit feedback: pass - hurt reaction frame and separate impact spark are available.
