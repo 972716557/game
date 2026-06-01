@@ -1,0 +1,53 @@
+{
+  "character": "Kael",
+  "source": "kael_action_sheet.png",
+  "dedicatedRunSource": "kael_run_sheet.png",
+  "sheet": {
+    "width": 1448,
+    "height": 1086,
+    "columns": 4,
+    "rows": 3,
+    "cellWidth": 362,
+    "cellHeight": 362,
+    "pivot": "bottom-center",
+    "unityTargetHeight": 1.52
+  },
+  "paletteIdentity": [
+    "black tousled hair",
+    "deep red scarf and torn cape strips",
+    "black agile swordsman outfit",
+    "silver shoulder and arm armor",
+    "brown belts and pouches",
+    "long one-handed sword",
+    "red and white slash arcs"
+  ],
+  "frames": [
+    { "index": 0, "grid": "row0_col0", "state": "idle_01", "fps": 2 },
+    { "index": 1, "grid": "row0_col1", "state": "idle_02", "fps": 2 },
+    { "index": 2, "grid": "row0_col2", "state": "walk_01", "fps": 8 },
+    { "index": 3, "grid": "row0_col3", "state": "walk_02", "fps": 8 },
+    { "index": 4, "grid": "row1_col0", "state": "run_01", "fps": 12 },
+    { "index": 5, "grid": "row1_col1", "state": "run_02", "fps": 12 },
+    { "index": 6, "grid": "row1_col2", "state": "light_attack_01", "fps": 12, "hitbox": "windup" },
+    { "index": 7, "grid": "row1_col3", "state": "light_attack_02", "fps": 12, "hitbox": "active" },
+    { "index": 8, "grid": "row2_col0", "state": "heavy_slash", "fps": 10, "hitbox": "active_heavy" },
+    { "index": 9, "grid": "row2_col1", "state": "dash_slash", "fps": 12, "hitbox": "active_dash" },
+    { "index": 10, "grid": "row2_col2", "state": "hurt_reaction", "fps": 8 },
+    { "index": 11, "grid": "row2_col3", "state": "recovery_ready", "fps": 8 }
+  ],
+  "runtimeBindings": {
+    "idle": [0, 1],
+    "walk": [2, 3, 2, 3],
+    "run": "kael_run_sheet.png: 6-frame sprint strip, preferred over action-sheet fallback frames 4/5",
+    "attack": [6, 7, 8, 9],
+    "hurt": [10],
+    "recovery": [11]
+  },
+  "combatTuning": {
+    "attackDuration": 0.32,
+    "activeHitTime": 0.14,
+    "attackRange": 1.22,
+    "lightComboRead": "1-2-3 slash chain compressed into the current demo attack window",
+    "futureUpgrade": "split Attack1, Attack2, Attack3, Heavy, DashAttack into Animator states when moving from prototype bootstrap to prefabs"
+  }
+}

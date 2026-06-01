@@ -1,0 +1,199 @@
+{
+  "character": "Kael",
+  "style": "HD-2D anime action game",
+  "mode": "platformer",
+  "references": [
+    "combat-reference-1",
+    "movement-reference",
+    "combat-reference-2"
+  ],
+  "identity_anchors": [],
+  "deliverables": {
+    "model_sheet": [
+      "hero_pose",
+      "front",
+      "side",
+      "back",
+      "face_closeup",
+      "equipment_details",
+      "weapon_callout",
+      "palette"
+    ],
+    "movement": [
+      "idle_01",
+      "idle_02",
+      "idle_03",
+      "walk_01",
+      "walk_02",
+      "walk_03",
+      "walk_04",
+      "run_01",
+      "run_02",
+      "run_03",
+      "run_04",
+      "jump_start",
+      "midair",
+      "fall",
+      "landing",
+      "dash_01",
+      "dash_02",
+      "crouch",
+      "turn_01",
+      "turn_02",
+      "turn_03"
+    ],
+    "combat": [
+      "light_01",
+      "light_02",
+      "light_03",
+      "heavy_slash",
+      "upward_slash",
+      "dash_attack",
+      "air_slash",
+      "guard",
+      "parry",
+      "hurt_01",
+      "hurt_02",
+      "downed",
+      "get_up",
+      "kneel",
+      "recovery"
+    ]
+  },
+  "unity_paths": {
+    "art": "Assets/Art/Characters/Kael",
+    "prefab": "Assets/Prefabs/Characters/Kael.prefab",
+    "controller": "Assets/Scripts/Characters/KaelController.cs",
+    "combat": "Assets/Scripts/Combat"
+  },
+  "animation_defaults": {
+    "idle_fps": 6,
+    "walk_fps": 10,
+    "run_fps": 12,
+    "attack_startup_frames": "1-2",
+    "attack_active_frames": "1-2",
+    "attack_recovery_frames": "2-4"
+  },
+  "twenty_pass_report": [
+    {
+      "pass": 1,
+      "name": "Reference inventory",
+      "status": "pending",
+      "notes": ""
+    },
+    {
+      "pass": 2,
+      "name": "Identity lock",
+      "status": "pending",
+      "notes": ""
+    },
+    {
+      "pass": 3,
+      "name": "Silhouette pass",
+      "status": "pending",
+      "notes": ""
+    },
+    {
+      "pass": 4,
+      "name": "Palette pass",
+      "status": "pending",
+      "notes": ""
+    },
+    {
+      "pass": 5,
+      "name": "Costume anchor pass",
+      "status": "pending",
+      "notes": ""
+    },
+    {
+      "pass": 6,
+      "name": "Weapon pass",
+      "status": "pending",
+      "notes": ""
+    },
+    {
+      "pass": 7,
+      "name": "Proportion pass",
+      "status": "pending",
+      "notes": ""
+    },
+    {
+      "pass": 8,
+      "name": "Face/hair pass",
+      "status": "pending",
+      "notes": ""
+    },
+    {
+      "pass": 9,
+      "name": "Turnaround pass",
+      "status": "pending",
+      "notes": ""
+    },
+    {
+      "pass": 10,
+      "name": "Movement pose pass",
+      "status": "pending",
+      "notes": ""
+    },
+    {
+      "pass": 11,
+      "name": "Combat pose pass",
+      "status": "pending",
+      "notes": ""
+    },
+    {
+      "pass": 12,
+      "name": "Cloth dynamics pass",
+      "status": "pending",
+      "notes": ""
+    },
+    {
+      "pass": 13,
+      "name": "Hitbox pass",
+      "status": "pending",
+      "notes": ""
+    },
+    {
+      "pass": 14,
+      "name": "VFX pass",
+      "status": "pending",
+      "notes": ""
+    },
+    {
+      "pass": 15,
+      "name": "Sprite slicing pass",
+      "status": "pending",
+      "notes": ""
+    },
+    {
+      "pass": 16,
+      "name": "Unity controller pass",
+      "status": "pending",
+      "notes": ""
+    },
+    {
+      "pass": 17,
+      "name": "Enemy reaction pass",
+      "status": "pending",
+      "notes": ""
+    },
+    {
+      "pass": 18,
+      "name": "Scene integration pass",
+      "status": "pending",
+      "notes": ""
+    },
+    {
+      "pass": 19,
+      "name": "Playtest pass",
+      "status": "pending",
+      "notes": ""
+    },
+    {
+      "pass": 20,
+      "name": "Final fidelity pass",
+      "status": "pending",
+      "notes": ""
+    }
+  ]
+}
