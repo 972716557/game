@@ -1,0 +1,214 @@
+{
+	"buildings": [
+		{
+			"h": 252,
+			"name": "bldg_cottage",
+			"path": "res://assets/town/sliced/bldg_cottage.png",
+			"w": 274
+		},
+		{
+			"h": 272,
+			"name": "bldg_town_hall",
+			"path": "res://assets/town/sliced/bldg_town_hall.png",
+			"w": 220
+		},
+		{
+			"h": 212,
+			"name": "bldg_clinic",
+			"path": "res://assets/town/sliced/bldg_clinic.png",
+			"w": 222
+		},
+		{
+			"h": 247,
+			"name": "bldg_greenhouse",
+			"path": "res://assets/town/sliced/bldg_greenhouse.png",
+			"w": 266
+		},
+		{
+			"h": 239,
+			"name": "bldg_hillside_house",
+			"path": "res://assets/town/sliced/bldg_hillside_house.png",
+			"w": 292
+		},
+		{
+			"h": 290,
+			"name": "bldg_lighthouse",
+			"path": "res://assets/town/sliced/bldg_lighthouse.png",
+			"w": 230
+		}
+	],
+	"harbor": [
+		{
+			"h": 206,
+			"name": "prop_fountain",
+			"path": "res://assets/town/sliced/prop_fountain.png",
+			"w": 240
+		},
+		{
+			"h": 226,
+			"name": "prop_stall_veg",
+			"path": "res://assets/town/sliced/prop_stall_veg.png",
+			"w": 212
+		},
+		{
+			"h": 225,
+			"name": "prop_stall_seafood",
+			"path": "res://assets/town/sliced/prop_stall_seafood.png",
+			"w": 212
+		},
+		{
+			"h": 161,
+			"name": "prop_fishing_boat",
+			"path": "res://assets/town/sliced/prop_fishing_boat.png",
+			"w": 228
+		},
+		{
+			"h": 218,
+			"name": "prop_crates_barrels",
+			"path": "res://assets/town/sliced/prop_crates_barrels.png",
+			"w": 242
+		},
+		{
+			"h": 290,
+			"name": "prop_crane",
+			"path": "res://assets/town/sliced/prop_crane.png",
+			"w": 210
+		},
+		{
+			"h": 252,
+			"name": "prop_lamp",
+			"path": "res://assets/town/sliced/prop_lamp.png",
+			"w": 104
+		},
+		{
+			"h": 225,
+			"name": "prop_hotspring",
+			"path": "res://assets/town/sliced/prop_hotspring.png",
+			"w": 296
+		},
+		{
+			"h": 22,
+			"name": "extra_08",
+			"path": "res://assets/town/sliced/extra_08.png",
+			"w": 38
+		}
+	],
+	"nature": [
+		{
+			"h": 241,
+			"name": "nat_pine_0",
+			"path": "res://assets/town/sliced/nat_pine_0.png",
+			"w": 152
+		},
+		{
+			"h": 198,
+			"name": "nat_pine_1",
+			"path": "res://assets/town/sliced/nat_pine_1.png",
+			"w": 141
+		},
+		{
+			"h": 220,
+			"name": "nat_tree_0",
+			"path": "res://assets/town/sliced/nat_tree_0.png",
+			"w": 170
+		},
+		{
+			"h": 232,
+			"name": "nat_tree_1",
+			"path": "res://assets/town/sliced/nat_tree_1.png",
+			"w": 234
+		},
+		{
+			"h": 222,
+			"name": "nat_palm",
+			"path": "res://assets/town/sliced/nat_palm.png",
+			"w": 164
+		},
+		{
+			"h": 101,
+			"name": "nat_bush_0",
+			"path": "res://assets/town/sliced/nat_bush_0.png",
+			"w": 126
+		},
+		{
+			"h": 100,
+			"name": "nat_bush_1",
+			"path": "res://assets/town/sliced/nat_bush_1.png",
+			"w": 164
+		},
+		{
+			"h": 115,
+			"name": "nat_fence_straight",
+			"path": "res://assets/town/sliced/nat_fence_straight.png",
+			"w": 135
+		},
+		{
+			"h": 107,
+			"name": "nat_fence_corner",
+			"path": "res://assets/town/sliced/nat_fence_corner.png",
+			"w": 188
+		},
+		{
+			"h": 145,
+			"name": "nat_garden",
+			"path": "res://assets/town/sliced/nat_garden.png",
+			"w": 234
+		},
+		{
+			"h": 110,
+			"name": "nat_rock_0",
+			"path": "res://assets/town/sliced/nat_rock_0.png",
+			"w": 145
+		},
+		{
+			"h": 106,
+			"name": "nat_rock_1",
+			"path": "res://assets/town/sliced/nat_rock_1.png",
+			"w": 152
+		}
+	],
+	"terrain": [
+		{
+			"h": 166,
+			"name": "tile_grass",
+			"path": "res://assets/town/sliced/tile_grass.png",
+			"w": 226
+		},
+		{
+			"h": 166,
+			"name": "tile_cobble",
+			"path": "res://assets/town/sliced/tile_cobble.png",
+			"w": 220
+		},
+		{
+			"h": 162,
+			"name": "tile_sand",
+			"path": "res://assets/town/sliced/tile_sand.png",
+			"w": 220
+		},
+		{
+			"h": 162,
+			"name": "tile_water",
+			"path": "res://assets/town/sliced/tile_water.png",
+			"w": 218
+		},
+		{
+			"h": 218,
+			"name": "tile_cliff",
+			"path": "res://assets/town/sliced/tile_cliff.png",
+			"w": 222
+		},
+		{
+			"h": 213,
+			"name": "tile_stairs",
+			"path": "res://assets/town/sliced/tile_stairs.png",
+			"w": 220
+		},
+		{
+			"h": 166,
+			"name": "tile_pier",
+			"path": "res://assets/town/sliced/tile_pier.png",
+			"w": 220
+		}
+	]
+}

@@ -1,0 +1,31 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="Script" path="res://scripts/TownZoneBuilder.gd" id="1_zone"]
+[ext_resource type="Script" path="res://scripts/MinimalHarborHUD.gd" id="2_hud"]
+[ext_resource type="Shader" path="res://shaders/storybook_grade.gdshader" id="3_grade"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_grade"]
+shader = ExtResource("3_grade")
+shader_parameter/exposure = 0.97
+shader_parameter/warmth = 0.05
+shader_parameter/vignette_strength = 0.12
+
+[node name="Zone4_SeawallBeach" type="Node2D"]
+script = ExtResource("1_zone")
+zone_id = "Zone4_SeawallBeach"
+
+[node name="MinimalHUD" type="CanvasLayer" parent="."]
+layer = 10
+script = ExtResource("2_hud")
+
+[node name="StorybookGradeLayer" type="CanvasLayer" parent="."]
+layer = 5
+
+[node name="GradeOverlay" type="ColorRect" parent="StorybookGradeLayer"]
+material = SubResource("ShaderMaterial_grade")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2

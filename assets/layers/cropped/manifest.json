@@ -1,0 +1,362 @@
+[
+	{
+		"h": 316,
+		"index": 0,
+		"layer": "cottage",
+		"path": "res://assets/layers/cropped/cottage_00.png",
+		"w": 350,
+		"x": 154,
+		"y": 64
+	},
+	{
+		"h": 38,
+		"index": 0,
+		"layer": "garden_fences",
+		"path": "res://assets/layers/cropped/garden_fences_00.png",
+		"w": 50,
+		"x": 142,
+		"y": 22
+	},
+	{
+		"h": 44,
+		"index": 1,
+		"layer": "garden_fences",
+		"path": "res://assets/layers/cropped/garden_fences_01.png",
+		"w": 106,
+		"x": 0,
+		"y": 58
+	},
+	{
+		"h": 104,
+		"index": 2,
+		"layer": "garden_fences",
+		"path": "res://assets/layers/cropped/garden_fences_02.png",
+		"w": 126,
+		"x": 674,
+		"y": 162
+	},
+	{
+		"h": 60,
+		"index": 3,
+		"layer": "garden_fences",
+		"path": "res://assets/layers/cropped/garden_fences_03.png",
+		"w": 112,
+		"x": 0,
+		"y": 174
+	},
+	{
+		"h": 60,
+		"index": 4,
+		"layer": "garden_fences",
+		"path": "res://assets/layers/cropped/garden_fences_04.png",
+		"w": 108,
+		"x": 498,
+		"y": 182
+	},
+	{
+		"h": 222,
+		"index": 5,
+		"layer": "garden_fences",
+		"path": "res://assets/layers/cropped/garden_fences_05.png",
+		"w": 266,
+		"x": 0,
+		"y": 286
+	},
+	{
+		"h": 266,
+		"index": 0,
+		"layer": "pier_boat",
+		"path": "res://assets/layers/cropped/pier_boat_00.png",
+		"w": 426,
+		"x": 548,
+		"y": 254
+	},
+	{
+		"h": 42,
+		"index": 0,
+		"layer": "foliage_props",
+		"path": "res://assets/layers/cropped/foliage_props_00.png",
+		"w": 60,
+		"x": 284,
+		"y": 0
+	},
+	{
+		"h": 30,
+		"index": 1,
+		"layer": "foliage_props",
+		"path": "res://assets/layers/cropped/foliage_props_01.png",
+		"w": 40,
+		"x": 564,
+		"y": 0
+	},
+	{
+		"h": 104,
+		"index": 2,
+		"layer": "foliage_props",
+		"path": "res://assets/layers/cropped/foliage_props_02.png",
+		"w": 96,
+		"x": 650,
+		"y": 0
+	},
+	{
+		"h": 28,
+		"index": 3,
+		"layer": "foliage_props",
+		"path": "res://assets/layers/cropped/foliage_props_03.png",
+		"w": 64,
+		"x": 206,
+		"y": 16
+	},
+	{
+		"h": 50,
+		"index": 4,
+		"layer": "foliage_props",
+		"path": "res://assets/layers/cropped/foliage_props_04.png",
+		"w": 26,
+		"x": 424,
+		"y": 18
+	},
+	{
+		"h": 146,
+		"index": 5,
+		"layer": "foliage_props",
+		"path": "res://assets/layers/cropped/foliage_props_05.png",
+		"w": 112,
+		"x": 128,
+		"y": 22
+	},
+	{
+		"h": 10,
+		"index": 6,
+		"layer": "foliage_props",
+		"path": "res://assets/layers/cropped/foliage_props_06.png",
+		"w": 12,
+		"x": 350,
+		"y": 28
+	},
+	{
+		"h": 16,
+		"index": 7,
+		"layer": "foliage_props",
+		"path": "res://assets/layers/cropped/foliage_props_07.png",
+		"w": 18,
+		"x": 334,
+		"y": 30
+	},
+	{
+		"h": 34,
+		"index": 8,
+		"layer": "foliage_props",
+		"path": "res://assets/layers/cropped/foliage_props_08.png",
+		"w": 46,
+		"x": 452,
+		"y": 36
+	},
+	{
+		"h": 136,
+		"index": 9,
+		"layer": "foliage_props",
+		"path": "res://assets/layers/cropped/foliage_props_09.png",
+		"w": 130,
+		"x": 452,
+		"y": 76
+	},
+	{
+		"h": 146,
+		"index": 10,
+		"layer": "foliage_props",
+		"path": "res://assets/layers/cropped/foliage_props_10.png",
+		"w": 108,
+		"x": 680,
+		"y": 84
+	},
+	{
+		"h": 48,
+		"index": 11,
+		"layer": "foliage_props",
+		"path": "res://assets/layers/cropped/foliage_props_11.png",
+		"w": 58,
+		"x": 880,
+		"y": 118
+	},
+	{
+		"h": 34,
+		"index": 12,
+		"layer": "foliage_props",
+		"path": "res://assets/layers/cropped/foliage_props_12.png",
+		"w": 76,
+		"x": 50,
+		"y": 144
+	},
+	{
+		"h": 24,
+		"index": 13,
+		"layer": "foliage_props",
+		"path": "res://assets/layers/cropped/foliage_props_13.png",
+		"w": 34,
+		"x": 10,
+		"y": 156
+	},
+	{
+		"h": 164,
+		"index": 14,
+		"layer": "foliage_props",
+		"path": "res://assets/layers/cropped/foliage_props_14.png",
+		"w": 68,
+		"x": 0,
+		"y": 180
+	},
+	{
+		"h": 24,
+		"index": 15,
+		"layer": "foliage_props",
+		"path": "res://assets/layers/cropped/foliage_props_15.png",
+		"w": 32,
+		"x": 544,
+		"y": 186
+	},
+	{
+		"h": 116,
+		"index": 16,
+		"layer": "foliage_props",
+		"path": "res://assets/layers/cropped/foliage_props_16.png",
+		"w": 38,
+		"x": 452,
+		"y": 212
+	},
+	{
+		"h": 102,
+		"index": 17,
+		"layer": "foliage_props",
+		"path": "res://assets/layers/cropped/foliage_props_17.png",
+		"w": 138,
+		"x": 778,
+		"y": 246
+	},
+	{
+		"h": 50,
+		"index": 18,
+		"layer": "foliage_props",
+		"path": "res://assets/layers/cropped/foliage_props_18.png",
+		"w": 74,
+		"x": 510,
+		"y": 250
+	},
+	{
+		"h": 108,
+		"index": 19,
+		"layer": "foliage_props",
+		"path": "res://assets/layers/cropped/foliage_props_19.png",
+		"w": 36,
+		"x": 682,
+		"y": 254
+	},
+	{
+		"h": 116,
+		"index": 20,
+		"layer": "foliage_props",
+		"path": "res://assets/layers/cropped/foliage_props_20.png",
+		"w": 40,
+		"x": 926,
+		"y": 324
+	},
+	{
+		"h": 34,
+		"index": 21,
+		"layer": "foliage_props",
+		"path": "res://assets/layers/cropped/foliage_props_21.png",
+		"w": 28,
+		"x": 598,
+		"y": 344
+	},
+	{
+		"h": 24,
+		"index": 22,
+		"layer": "foliage_props",
+		"path": "res://assets/layers/cropped/foliage_props_22.png",
+		"w": 20,
+		"x": 368,
+		"y": 358
+	},
+	{
+		"h": 24,
+		"index": 23,
+		"layer": "foliage_props",
+		"path": "res://assets/layers/cropped/foliage_props_23.png",
+		"w": 22,
+		"x": 344,
+		"y": 360
+	},
+	{
+		"h": 16,
+		"index": 24,
+		"layer": "foliage_props",
+		"path": "res://assets/layers/cropped/foliage_props_24.png",
+		"w": 14,
+		"x": 586,
+		"y": 370
+	},
+	{
+		"h": 30,
+		"index": 25,
+		"layer": "foliage_props",
+		"path": "res://assets/layers/cropped/foliage_props_25.png",
+		"w": 46,
+		"x": 404,
+		"y": 446
+	},
+	{
+		"h": 78,
+		"index": 26,
+		"layer": "foliage_props",
+		"path": "res://assets/layers/cropped/foliage_props_26.png",
+		"w": 122,
+		"x": 248,
+		"y": 484
+	},
+	{
+		"h": 18,
+		"index": 27,
+		"layer": "foliage_props",
+		"path": "res://assets/layers/cropped/foliage_props_27.png",
+		"w": 16,
+		"x": 368,
+		"y": 488
+	},
+	{
+		"h": 42,
+		"index": 28,
+		"layer": "foliage_props",
+		"path": "res://assets/layers/cropped/foliage_props_28.png",
+		"w": 114,
+		"x": 366,
+		"y": 534
+	},
+	{
+		"h": 16,
+		"index": 29,
+		"layer": "foliage_props",
+		"path": "res://assets/layers/cropped/foliage_props_29.png",
+		"w": 18,
+		"x": 482,
+		"y": 544
+	},
+	{
+		"h": 84,
+		"index": 0,
+		"layer": "characters",
+		"path": "res://assets/layers/cropped/characters_00.png",
+		"w": 42,
+		"x": 492,
+		"y": 308
+	},
+	{
+		"h": 46,
+		"index": 1,
+		"layer": "characters",
+		"path": "res://assets/layers/cropped/characters_01.png",
+		"w": 50,
+		"x": 366,
+		"y": 394
+	}
+]

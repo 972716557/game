@@ -1,0 +1,176 @@
+{
+	"diver": [
+		{
+			"h": 138,
+			"name": "diver_0_swim",
+			"path": "res://assets/underwater/sliced/diver_0_swim.png",
+			"w": 190,
+			"x": 26,
+			"y": 224
+		},
+		{
+			"h": 174,
+			"name": "diver_1_aim",
+			"path": "res://assets/underwater/sliced/diver_1_aim.png",
+			"w": 206,
+			"x": 232,
+			"y": 204
+		},
+		{
+			"h": 174,
+			"name": "diver_2_thrust",
+			"path": "res://assets/underwater/sliced/diver_2_thrust.png",
+			"w": 214,
+			"x": 436,
+			"y": 204
+		},
+		{
+			"h": 178,
+			"name": "diver_3_flashlight",
+			"path": "res://assets/underwater/sliced/diver_3_flashlight.png",
+			"w": 224,
+			"x": 624,
+			"y": 204
+		},
+		{
+			"h": 158,
+			"name": "diver_4_cling",
+			"path": "res://assets/underwater/sliced/diver_4_cling.png",
+			"w": 114,
+			"x": 870,
+			"y": 218
+		}
+	],
+	"fish": [
+		{
+			"h": 114,
+			"name": "fish_mackerel",
+			"path": "res://assets/underwater/sliced/fish_mackerel.png",
+			"w": 284,
+			"x": 46,
+			"y": 98
+		},
+		{
+			"h": 134,
+			"name": "fish_seabass",
+			"path": "res://assets/underwater/sliced/fish_seabass.png",
+			"w": 278,
+			"x": 378,
+			"y": 88
+		},
+		{
+			"h": 86,
+			"name": "fish_sardine",
+			"path": "res://assets/underwater/sliced/fish_sardine.png",
+			"w": 240,
+			"x": 724,
+			"y": 112
+		},
+		{
+			"h": 200,
+			"name": "rare_0_camo",
+			"path": "res://assets/underwater/sliced/rare_0_camo.png",
+			"w": 296,
+			"x": 40,
+			"y": 286
+		},
+		{
+			"h": 222,
+			"name": "rare_1_stunned",
+			"path": "res://assets/underwater/sliced/rare_1_stunned.png",
+			"w": 308,
+			"x": 358,
+			"y": 264
+		},
+		{
+			"h": 174,
+			"name": "rare_2_exhausted",
+			"path": "res://assets/underwater/sliced/rare_2_exhausted.png",
+			"w": 304,
+			"x": 696,
+			"y": 302
+		}
+	],
+	"props": [
+		{
+			"h": 196,
+			"name": "harpoon_wood",
+			"path": "res://assets/underwater/sliced/harpoon_wood.png",
+			"w": 200,
+			"x": 56,
+			"y": 40
+		},
+		{
+			"h": 208,
+			"name": "harpoon_iron",
+			"path": "res://assets/underwater/sliced/harpoon_iron.png",
+			"w": 204,
+			"x": 278,
+			"y": 36
+		},
+		{
+			"h": 162,
+			"name": "flashlight_prop",
+			"path": "res://assets/underwater/sliced/flashlight_prop.png",
+			"w": 192,
+			"x": 516,
+			"y": 58
+		},
+		{
+			"h": 208,
+			"name": "light_cone",
+			"path": "res://assets/underwater/sliced/light_cone.png",
+			"w": 228,
+			"x": 742,
+			"y": 40
+		},
+		{
+			"h": 168,
+			"name": "rock_spike_0",
+			"path": "res://assets/underwater/sliced/rock_spike_0.png",
+			"w": 210,
+			"x": 54,
+			"y": 276
+		},
+		{
+			"h": 200,
+			"name": "rock_spike_1",
+			"path": "res://assets/underwater/sliced/rock_spike_1.png",
+			"w": 214,
+			"x": 308,
+			"y": 244
+		},
+		{
+			"h": 178,
+			"name": "urchin_0",
+			"path": "res://assets/underwater/sliced/urchin_0.png",
+			"w": 196,
+			"x": 564,
+			"y": 266
+		},
+		{
+			"h": 152,
+			"name": "urchin_1",
+			"path": "res://assets/underwater/sliced/urchin_1.png",
+			"w": 176,
+			"x": 790,
+			"y": 286
+		},
+		{
+			"h": 88,
+			"name": "ui_o2_bar",
+			"path": "res://assets/underwater/sliced/ui_o2_bar.png",
+			"w": 442,
+			"x": 56,
+			"y": 466
+		},
+		{
+			"h": 78,
+			"name": "ui_stamina_bar",
+			"path": "res://assets/underwater/sliced/ui_stamina_bar.png",
+			"w": 414,
+			"x": 552,
+			"y": 472
+		}
+	]
+}
